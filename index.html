@@ -7,9 +7,27 @@
 </head>
 <body>
     <p>Rock Paper Scissors</p>
-    <button>Rock</button>
-    <button>Paper</button>
-    <button>Scissors</button>
+    <button onclick="
+    console.log('You: Rock');
+    person = 1;
+    oppChoice();
+    result();
+    "
+    >Rock</button>
+    <button onclick="
+    console.log('You: Paper');
+    person = 2;
+    oppChoice();
+    result();
+    "
+    >Paper</button>
+    <button onclick="
+    console.log('You: Scissors');
+    person = 3;
+    oppChoice();
+    result();
+    "
+    >Scissors</button>
 
     <script src="index.js"></script>
 </body>
