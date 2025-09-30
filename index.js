@@ -21,3 +21,21 @@ function result() {
     else if(person === 3 && opp === 2) console.log("You win");
     else console.log("You lose");   
 }
+
+function playGame(num) {
+    person = num;
+    switch (person) {
+        case 1:
+            console.log("You: Rock");          
+            break;
+        case 2:
+            console.log("You: Paper");          
+            break;
+        case 3:
+            console.log("You: Scissors");          
+            break;
+    }
+    oppChoice();
+    result();
+    console.log();
+}
