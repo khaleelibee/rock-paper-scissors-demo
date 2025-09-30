@@ -1,5 +1,11 @@
 let person;
 let opp = Math.ceil(Math.random()*3);
+
+let score = {
+    Win:0,
+    Lose:0,
+    Draw:0
+}
 function oppChoice(){
     switch (opp) {
         case 1:
@@ -15,13 +21,18 @@ function oppChoice(){
 }
 
 function result() {
-    if (person === opp) console.log("Tie");
-    else if(person === 1 && opp === 3) console.log("You win");
-    else if(person === 2 && opp === 1) console.log("You win");
-    else if(person === 3 && opp === 2) console.log("You win");
-    else console.log("You lose");   
+    if (person === opp){console.log("Tie"); score.Draw++;}
+    else if(person === 1 && opp === 3){console.log("You win");score.Win++;}
+    else if(person === 2 && opp === 1){console.log("You win");score.Win++;}
+    else if(person === 3 && opp === 2){console.log("You win");score.Win++;}
+    else {console.log("You lose"); score.Lose++}   
 }
-
+function reset(){
+    score.Win = 0;
+    score.Draw = 0;
+    score.Lose = 0;
+    alert("Reset Successful");
+}
 function playGame(num) {
     person = num;
     switch (person) {
@@ -38,4 +49,5 @@ function playGame(num) {
     oppChoice();
     result();
     console.log();
+    alert(`Win:${score.Win} Draw:${score.Draw} Lose:${score.Lose}`);
 }
